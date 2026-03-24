@@ -8,3 +8,7 @@ car sales
 3.  sklearn
 4.  matplotlib
 5.  seaborn
+### EDA 
+Explored data 
+### Preprocessing
+
